@@ -15,6 +15,30 @@ additional visibility into subscriber service continuity.
 OpenCCMWatcher aims to make this capability accessible,
 interoperable and useful to network operations teams.
 
+## Community vision
+
+OpenCCMWatcher seeks to encourage wider adoption of
+Ethernet OAM across the FTTH industry.
+
+Our objectives are to:
+
+- Encourage more FTTH network operators to enable
+  CCM transmission on their ONTs.
+- Encourage more RISPs to consume CCM telemetry
+  for operational benefit.
+- Encourage OLT and ONT vendors to share configuration
+  guidance and implementation knowledge.
+- Develop common data models, open-source tools and
+  operational best practices.
+- Demonstrate the mutual operational and commercial
+  benefits of Ethernet OAM across wholesale and
+  retail network boundaries.
+
+By reducing the barriers to both enabling and consuming
+CCM telemetry, the community aims to make Ethernet OAM
+a widely adopted service assurance capability across
+open-access FTTH networks.
+
 ## Operational capabilities
 
 The initial project focuses on:
@@ -50,12 +74,23 @@ operational assertions and their interpretation.
 Operator-specific profiles describe network-specific
 CCM behaviour and configuration requirements.
 
+### Vendor configuration
+
+Community-contributed configuration guides describing
+how to enable CCM transmission on ONTs across different
+OLT and ONT vendor platforms.
+
+This workstream aims to help FTTH operators make
+Ethernet OAM telemetry available to their RISP partners.
+
 ## Documentation
 
 - [OpenCCMWatcher ODPS](odps/OpenCCMWatcher-ODPS.md)
 - [CityFibre operator profile](odps/operator-profiles/CityFibre-Y1731-operator-profile.md)
 - [Operator profile template](odps/operator-profiles/operator-profile-template.md)
 - [Continuous monitor v0.1.0 specification](continuous-monitor/continuous-monitor-specification-v0.1.0.md)
+
+- [Vendor configuration guides](vendor-configuration/README.md)
 
 ## Repository structure
 
@@ -66,17 +101,19 @@ CCM behaviour and configuration requirements.
 | on-demand-diagnostics | Router CLI diagnostic procedures |
 | ai-prompts | AI-assisted interpretation and diagnostics |
 | integrations | Community monitoring system integrations |
+| vendor-configuration | OLT and ONT configuration guides |
 | roadmap | Proposed enhancements and future development |
 
 ## Community contributions
 
 We welcome contributions from wholesale network operators,
-RISPs, network engineers, monitoring platform developers
-and researchers.
+RISPs, OLT and ONT vendors, network engineers,
+monitoring platform developers and researchers.
 
 Areas of particular interest include:
 
 - Additional operator behaviour profiles.
+- Vendor-specific OLT and ONT configuration guides.
 - Router-specific collection and diagnostic procedures.
 - Monitoring system integrations.
 - Validation of operational assertions.
