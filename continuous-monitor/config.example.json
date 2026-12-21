@@ -1,0 +1,20 @@
+{
+  "operator_id": "cityfibre",
+  "profile_id": "cityfibre-wholesale-ftth",
+  "profile_version": "0.2.0",
+  "observation_point_id": "example-observation-point",
+  "enni_id": "example-enni",
+  "capture_interface": "example-interface",
+  "db_path": "data/open-ccm-watcher.sqlite",
+  "operating_mode": "discovery",
+  "expected_meg_level": 4,
+  "expected_mep_id": 4,
+  "ccm_interval_seconds": 10,
+  "continuity_timeout_multiplier": 3.5,
+  "state_evaluation_period_seconds": 1,
+  "collector_heartbeat_period_seconds": 5,
+  "collector_heartbeat_timeout_seconds": 15,
+  "configured_s_vlan": null,
+  "single_tag_role": "unknown",
+  "excluded_source_macs": []
+}
