@@ -12,3 +12,8 @@ __pycache__/
 *.pcap
 *.pcapng
 *.log
+
+# Private deployment configuration
+config/local.json
+*.sqlite3-wal
+*.sqlite3-shm
